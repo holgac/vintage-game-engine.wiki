@@ -1,5 +1,9 @@
 This is a general TODO list for the project.
 
+# Core #
+* Resource json file generation with python
+
+
 # Scene #
 * Load prefabs
 * Convert prefabs into entities
