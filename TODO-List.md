@@ -12,4 +12,3 @@ This is a general TODO list for the project.
 
 # Input #
 * Mouse support (relative/abs coordinates)
-* Axis support
